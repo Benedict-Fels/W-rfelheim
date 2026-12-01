@@ -1,0 +1,7 @@
+# Nur die Dateien für GitHub Pages hochladen, alles andere in diesem Ordner ignorieren
+*
+!.gitignore
+!index.html
+!peerjs.min.js
+!README.md
+!LICENSE-peerjs.txt
